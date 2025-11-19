@@ -1,5 +1,5 @@
 {
-   "browser_action": {
+   "action": {
       "default_icon": "icon.png",
       "default_popup": "index.html",
       "default_title": "HTML5 Universal Speed Hack PLUS"
@@ -7,15 +7,15 @@
    "content_scripts": [ {
       "all_frames": true,
       "js": [ "contentScript.js" ],
-      "matches": [ "\u003Call_urls>" ],
+      "matches": [ "<all_urls>" ],
       "run_at": "document_start"
    } ],
    "description": "This is a modded version of the HTML5 Universal Speed Hack made by TheByteyear",
    "icons": {
       "162": "icon.png"
    },
-   "manifest_version": 2,
+   "manifest_version": 3,
    "name": "HUSH+",
-   "permissions": [ "\u003Call_urls>" ],
+   "host_permissions": [ "<all_urls>" ],
    "version": "11.11"
 }
